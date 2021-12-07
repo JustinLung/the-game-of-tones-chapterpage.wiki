@@ -5,7 +5,7 @@
 - [👀 Analyse](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%F0%9F%91%80-Analyse)
 - [🎨 Ontwerp](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%F0%9F%8E%A8-Ontwerp)
 - [🔨 Bouwen](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%F0%9F%94%A8-Bouwen)
-- [✨ Testen]()
+- [✨ Testen](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%E2%9C%A8-Testen)
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/JustinLung/the-game-of-tones-chapterpage)
