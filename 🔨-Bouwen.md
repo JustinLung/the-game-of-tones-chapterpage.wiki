@@ -10,5 +10,5 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 
 ### 🐲 Justin's Taken:
 
-
+## 💻 Code Conventions
 Binnen het team hebben wij een aantal code conventions gemaakt. Deze is te zien op de [💻 Code Conventions](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%F0%9F%92%BB-Code-Conventies) pagina.
