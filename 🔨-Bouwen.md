@@ -6,7 +6,7 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 ![Nuxtjs - Splash Screen](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/nuxtjs-splash-screen.png)
 
 ## ✔️ Taakverdeling
-Verder hebben wij binnen het team een aantal taken verdeeld. De uitgebreide taakverdeling is ook te zien op ons [Github Projects Board](https://github.com/JustinLung/the-game-of-tones-chapterpage/projects/1)
+**Verder hebben wij binnen het team een aantal taken verdeeld. De uitgebreide taakverdeling is ook te zien op ons [Github Projects Board](https://github.com/JustinLung/the-game-of-tones-chapterpage/projects/1)**
 
 ### 🤟 Daan's Taken:
 
