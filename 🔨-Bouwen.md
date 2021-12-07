@@ -10,8 +10,8 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 ## 💻 Code Conventions
 Voordat wij met het project waren begonnen met bouwen, hebben wij als team een aantal code conventions opgesteld.
 
-### HTML
+### 💀 HTML
 
-### CSS
+### 🎁 CSS
 
-### JavaScript
+### 🔥 JS
