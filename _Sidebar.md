@@ -1,3 +1,4 @@
+# 🧧 Sidebar
 [🏠 Home](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki)  
 [✉ Debriefing](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%E2%9C%89-Debriefing)  
 [👀 Analyse](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%F0%9F%91%80-Analyse)  
