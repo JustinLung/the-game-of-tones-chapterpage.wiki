@@ -2,6 +2,6 @@
 
 ![Nuxtjs - Splash Screen](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/nuxtjs-splash-screen.png)
 
-## Taakverdeling
+## ✅ Taakverdeling
 
-## Code Conventions
+## 💻 Code Conventions
