@@ -4,7 +4,7 @@
 - [👀 Analyse]()
 - [🎨 Ontwerp]()
 - [🔨 Bouwen]()
-- [✨ Optimalisatie]()
+- [✨ Testen]()
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code]()
