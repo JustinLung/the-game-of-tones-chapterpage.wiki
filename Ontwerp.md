@@ -8,8 +8,8 @@ Zoals eerder vermeld in de wiki, hebben wij ook een styleguide ontvangen. Hieron
 ![Style Guide - The Game Of Tones](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/style%20sheet.png)
 
 ## 🤖 Prototype
-
-## ⚙️ Iconen
+Het prototype is al ontwikkelt door de opdrachtgevers. Dit gaan wij verder uitbouwen in HTML, CSS & JS
+![Prototype Design](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/prototype-image.png)
 
 
 
