@@ -6,12 +6,3 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 ![Nuxtjs - Splash Screen](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/nuxtjs-splash-screen.png)
 
 ## ✔️ Taakverdeling
-
-## 💻 Code Conventions
-Voordat wij met het project waren begonnen met bouwen, hebben wij als team een aantal code conventions opgesteld.
-
-### 💀 HTML
-
-### 🎁 CSS
-
-### 🔥 JS
