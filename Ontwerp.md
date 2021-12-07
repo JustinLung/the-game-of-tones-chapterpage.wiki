@@ -4,6 +4,8 @@
 Tijdens deze sprint, was het schetsen van een ontwerp niet van toepassing geweest. Van animaties tot het uiteindelijk prototype, is dit allemaal al vormgegeven. Dit was dus erg nuttig voor ons als team.
 
 ## 🦋 Styleguide
+Zoals eerder vermeld in de wiki, hebben wij ook een styleguide ontvangen. Hieronder is er een voorbeeld van de styleguide.
+![Style Guide - The Game Of Tones](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/style%20sheet.png)
 
 ## 🤖 Prototype
 
