@@ -1,5 +1,11 @@
 **Aangezien wij alle assets hebben ontvangen van de opdrachtgever, was het al snel duidelijk dat wij meteen aan de slag konden gaan met de code. Wij hebben als team besloten om dit project met Nuxt.js te bouwen. Dit omdat Nuxt.js erg SEO friendly is en omdat het gebruik maken van routing erg handig is.**
 
+## 🦯 Living Styleguide
+De styleguide, hebben wij tot leven gebracht met behulp van vanilla HTML, CSS & JS. Hierbij worden alle stylen, componenten, kleuren etc. weergegeven op de website.
+
+- [🌐 Live](http://gotstyleguide.student.fdnd.nl/)
+- [✉️ Repository](https://github.com/JustinLung/the-game-of-tones-styleguide)
+
 ## 🍀 Nuxtjs
 Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van development, omdat er al heel veel features ingebouwd zitten. Denk hierbij aan routing, SEO optimalisatie en worden components automatisch geimporteert.
 
