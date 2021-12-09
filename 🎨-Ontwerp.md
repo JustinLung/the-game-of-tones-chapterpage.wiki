@@ -8,7 +8,9 @@ Zoals eerder vermeld in de wiki, hebben wij ook een styleguide ontvangen. Hieron
 ![Style Guide - The Game Of Tones](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/style%20sheet.png)
 
 De styleguide, hebben wij tot leven gebracht met behulp van HTML, CSS & JS.
+
 [🌐 Live](http://gotstyleguide.student.fdnd.nl/)
+
 [✉️ Repository](https://github.com/JustinLung/the-game-of-tones-styleguide)
 
 ## 🤖 Prototype
