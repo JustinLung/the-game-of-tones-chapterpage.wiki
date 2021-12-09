@@ -7,7 +7,7 @@ Tijdens deze sprint, was het schetsen van een ontwerp niet van toepassing gewees
 Zoals eerder vermeld in de wiki, hebben wij ook een styleguide ontvangen. Hieronder is er een voorbeeld van de styleguide.
 ![Style Guide - The Game Of Tones](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/style%20sheet.png)
 
-De styleguide, hebben wij tot leven gebracht met behulp van HTML, CSS & JS.
+De styleguide, hebben wij tot leven gebracht met behulp van HTML, CSS & JS. Hierbij worden alle stylen, componenten, kleuren etc. weergegeven op de website.
 
 - [🌐 Live](http://gotstyleguide.student.fdnd.nl/)
 - [✉️ Repository](https://github.com/JustinLung/the-game-of-tones-styleguide)
