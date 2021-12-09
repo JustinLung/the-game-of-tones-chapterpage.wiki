@@ -18,7 +18,5 @@ De volgorde is:
  4. Visual
  5. Misc
 
-***
-
 - Limit Shorthand notation
 - Kort maar concrete comments schrijven
