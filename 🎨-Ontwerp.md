@@ -17,6 +17,8 @@ In Draw.io, hebben wij een structural navigation geschetst van de web app.
 
 ![The Game of Tones Navigation](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/0b1b0fee8060943e3bdaf0dc19e765b122eefc68/docs/navigation.svg)
 
+![Navigation Sketch](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/navigation-sketch.png?raw=true)
+
 
 
 
