@@ -12,6 +12,10 @@ Het prototype is al ontwikkelt door de opdrachtgevers. Dit gaan wij verder uitbo
 ![Prototype Design](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/prototype-image.png)
 
 
+## 🧭 Navigation
+![The Game of Tones Navigation](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/0b1b0fee8060943e3bdaf0dc19e765b122eefc68/docs/navigation.svg)
+
+
 
 
 
