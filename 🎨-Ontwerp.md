@@ -5,7 +5,10 @@ Tijdens deze sprint, was het schetsen van een ontwerp niet van toepassing gewees
 
 ## 🦋 Styleguide
 Zoals eerder vermeld in de wiki, hebben wij ook een styleguide ontvangen. Hieronder is er een voorbeeld van de styleguide.
-![Style Guide - The Game Of Tones](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/style%20sheet.png)
+![Style Guide - The Game Of Tones](https://raw.githubusercontent.com/JustinLung/the-game-of-tones-chapterpage/main/docs/style%20sheet.png)  
+
+Omdat deze opdracht hun styleguide nog niet helemaal volledig bestaat hebben wij besloten om een living styleguide te maken die later uitgebreid kan worden.  
+[Styleguide](http://gotstyleguide.student.fdnd.nl/)
 
 ## 🤖 Prototype
 Het prototype is al ontwikkelt door de opdrachtgevers. Dit gaan wij verder uitbouwen in HTML, CSS & JS
