@@ -23,7 +23,6 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 - [🚢 Onboarding](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/8)
 - [🪵 Log In Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/9)
 - [📚 Chapter Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/2)
-- [🧑‍🍳 Main Menu](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/4)
 
 ## 💻 Code Conventions
 Binnen het team hebben wij een aantal code conventions gemaakt. Deze is te zien op de [💻 Code Conventions](https://github.com/JustinLung/the-game-of-tones-chapterpage/wiki/%F0%9F%92%BB-Code-Conventies) pagina.
