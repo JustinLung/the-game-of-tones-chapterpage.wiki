@@ -18,6 +18,7 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 - [🔌 Deploy Script](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/5)
 - [📲 Start Screen](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/3)
 - [🧑‍🍳 Main Menu](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/4)
+- [📚 Chapter Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/2)
 - [📑 Page Transitions](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/14)
 
 ### 🐲 Justin's Taken:
