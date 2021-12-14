@@ -21,6 +21,7 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 - [🧑‍🍳 Main Menu](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/4)
 - [📚 Chapter Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/2)
 - [📑 Page Transitions](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/14)
+
 **Documentation Issues**
 - [🤓 Readme](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/7)
 - [🧾 Wiki Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/6)
@@ -31,6 +32,7 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 - [🪵 Log In Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/9)
 - [📚 Chapter Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/2)
 - [📑 Page Transitions](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/14)
+
 **Documentation Issues**
 - [🤓 Readme](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/7)
 - [🧾 Wiki Page](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues/6)
