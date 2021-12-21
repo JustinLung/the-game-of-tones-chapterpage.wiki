@@ -1,4 +1,3 @@
-# 🧪 Lighthouse
 **Tijdens de testfase hebben wij een aantal testjes gedaan. Denk hierbij aan het optimaliseren van onze website. Hiervoor hebben wij tools gebruikt zoals Lighthouse. Aangezien de website niet op mobiel hoeft te werken, hebben wij de website alleen op desktop getest.**
 
 ## Score voor aanpassingen
