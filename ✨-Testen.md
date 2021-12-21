@@ -1,6 +1,6 @@
 # Rapportage webtoegankelijkheid-test voor de Game of Tones Navigation Floe.
 
-Datum webtoegankelijkheid-test: 21-12-2021
+Datum webtoegankelijkheid-test: 21 december 2021
 
 Webtoegankelijkheid-test uitgevoerd door: Justin Lung & Daan Korver
 
