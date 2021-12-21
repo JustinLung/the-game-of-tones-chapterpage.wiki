@@ -7,4 +7,5 @@ Bij de onboarding pagina, is het te zien dat er een aantal verbeter punten nodig
 - Ensure text remains visible during webfont load
 - Image elements do not have explicit width and height
 - Serve static assets with an efficient cache policy 
+
 ![Onboarding score before](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/onboading-score-before.png?raw=true)
