@@ -1,4 +1,4 @@
-# Rapportage webtoegankelijkheid-test voor de Game of Tones Navigation Floe.
+# Rapportage webtoegankelijkheid-test voor de Game of Tones Navigation Flow.
 
 Datum webtoegankelijkheid-test: 21 december 2021
 
