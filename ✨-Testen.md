@@ -30,3 +30,8 @@ Bij de Chapter pagina, is de performance en de accessibility 100. Het enige verb
 - Document does not have a meta descriptionDescription text is empty.
 ![Chapter Page Before Score](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/chapter-page-score-before.png?raw=true)
 
+## 🥅 Score na aanpassingen
+### ⛵ Onboarding pagina
+### 🔒 Login Pagina
+### 🔵 Main Menu
+### 📚 Chapter Introduction
