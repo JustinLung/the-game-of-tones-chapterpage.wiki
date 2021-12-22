@@ -32,7 +32,26 @@ Bij de Chapter pagina, is de performance en de accessibility 100. Het enige verb
 
 ## 🥅 Score na aanpassingen
 Wij hebben als team de aanpassingen toegevoegd en deze verbeterd.
+
+### ⚽ Algemeen
+De SEO score voordat wij de verbeteringen hadden toegepast, was 90. Door dit naar 100 te brengen, hebben wij in de nuxt-config.js bestand een meta description tag toegevoegd, zodat deze een score voor 100 krijgt voor elke pagina.
+
 ### ⛵ Onboarding pagina
+De onboarding pagina had eerst een accessibility score van 97. Dit komt doordat de vue-slick-slider plugin een aria tag had. Dit hebben wij weggehaald zodat de accessibility score 100 wordt.
+![Onboarding Score After](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/onboarding-after-score.png?raw=true)
+
 ### 🔒 Login Pagina
+De Accessibility score van de login pagina, was eerst op 83. Dit komt omdat de label geen for attribute had en de inputs geen id. Dit hebben wij aangepast en is de score nu 100 geworden.
+![Login Score After](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/login-after-score.png?raw=true)
+
 ### 🔵 Main Menu
+De SEO van deze pagina is verbeterd doormiddel van de meta tag in de nuxt-config.js bestand.
+![Menu Score After ](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/menu-after-score.png?raw=true)
+
 ### 📚 Chapter Introduction
+De SEO van deze pagina is verbeterd doormiddel van de meta tag in de nuxt-config.js bestand.
+![Chapter Score After](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/chapter-score-after.png?raw=true)
+
+### 📚 Chapter Page
+De SEO van deze pagina is verbeterd doormiddel van de meta tag in de nuxt-config.js bestand.
+![Chapter Page Score After](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/chapter-page-score-after.png?raw=true)
