@@ -18,4 +18,15 @@ Bij de login pagina, is het ook te zien dat er een aantal verbeter punten nodig 
 ### 🔵 Main Menu
 Bij de Menu pagina, is de performance en de accessibility 100. Het enige verbeterpunt, is de SEO. Dit kan verbeterd worden door:
 - Document does not have a meta descriptionDescription text is empty.
+![Main Menu Score Before](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/menu-before-score.png?raw=true)
+
+### 📚 Chapter Introduction
+Bij de Chapter introduction pagina, is de performance en de accessibility 100. Het enige verbeterpunt, is de SEO. Dit kan verbeterd worden door:
+- Document does not have a meta descriptionDescription text is empty.
+![Chapter Introduction Before Score](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/chapter-before-score.png?raw=true)
+
+### 📚 Chapter Page
+Bij de Chapter pagina, is de performance en de accessibility 100. Het enige verbeterpunt, is de SEO. Dit kan verbeterd worden door:
+- Document does not have a meta descriptionDescription text is empty.
+![Chapter Page Before Score](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/chapter-page-score-before.png?raw=true)
 
