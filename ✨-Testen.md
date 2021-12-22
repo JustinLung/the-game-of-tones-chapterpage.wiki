@@ -31,6 +31,7 @@ Bij de Chapter pagina, is de performance en de accessibility 100. Het enige verb
 ![Chapter Page Before Score](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/chapter-page-score-before.png?raw=true)
 
 ## 🥅 Score na aanpassingen
+Wij hebben als team de aanpassingen toegevoegd en deze verbeterd.
 ### ⛵ Onboarding pagina
 ### 🔒 Login Pagina
 ### 🔵 Main Menu
