@@ -8,3 +8,14 @@ Bij de onboarding pagina, is het te zien dat er een aantal verbeter punten nodig
 - Serve static assets with an efficient cache policy 
 
 ![Onboarding score before](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/onboading-score-before.png?raw=true)
+
+### 🔒 Login Pagina
+Bij de login pagina, is het ook te zien dat er een aantal verbeter punten nodig zijn.
+- Document does not have a meta description
+- Form elements do not have associated labels
+![Login Score Before](https://github.com/JustinLung/the-game-of-tones-chapterpage/blob/main/docs/login-score-before.png?raw=true)
+
+### 🔵 Main Menu
+Bij de Menu pagina, is de performance en de accessibility 100. Het enige verbeterpunt, is de SEO. Dit kan verbeterd worden door:
+- Document does not have a meta descriptionDescription text is empty.
+
